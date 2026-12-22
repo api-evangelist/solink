@@ -64,5 +64,121 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Solink is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://equityzen.com/company/solink
+Solink provides an AI‑powered video surveillance and analytics platform that helps physical‑operation teams across retail, hospitality, and other industries to detect incidents, improve safety, and gain actionable insights. Leveraging computer vision, edge processing, and cloud analytics, Solink enables real‑time monitoring, automated alerts, and detailed reporting to reduce loss, enhance security, and optimize operational efficiency.
+
+**Areas:** Company · Video Surveillance · AI · Analytics · Security
+
+## Solink on APIs.io
+
+Everything profiled for Solink is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/solink/](https://apis.io/providers/solink/)** — or go straight to one of the APIs or properties below.
+
+### APIs (8)
+
+- [Solink REST API](https://apis.io/apis/solink/solink-rest-api/) — Solink’s REST API enables developers to integrate with Solink for events, reports, sites, devices, and cameras.
+- [Solink Cameras API](https://apis.io/apis/solink/solink-cameras-api/) — The Cameras API from Solink, for cameras.
+- [Solink Devices API](https://apis.io/apis/solink/solink-devices-api/) — The Devices API from Solink, for devices.
+- [Solink Events API](https://apis.io/apis/solink/solink-events-api/) — The Events API from Solink, for events.
+- [Solink OAuth API](https://apis.io/apis/solink/solink-oauth-api/) — The Oauth API from Solink, for oauth.
+- [Solink Reports API](https://apis.io/apis/solink/solink-reports-api/) — The Reports API from Solink, for reports.
+- [Solink Sites API](https://apis.io/apis/solink/solink-sites-api/) — The Sites API from Solink, for sites.
+- [Solink Video API](https://apis.io/apis/solink/solink-video-api/) — The Video API from Solink, for video.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Solink Agentic Access](https://apis.io/agentic-access/solink/solink-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Solink API Rules](https://apis.io/rules/solink/solink-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Solink Authentication](https://apis.io/security/solink/solink-authentication/)
+- [Solink Domain Security](https://apis.io/security/solink/solink-domain-security/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Solink Rate Limits](https://apis.io/rate-limits/solink/solink-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://solink.com)
+- [Documentation](https://solink.com/vision-intelligence-platform/)
+- [Getting started](https://apidocs.solink.com/reference/data-integrations-webhook-setup)
+- [API reference](https://apidocs.solink.com/reference)
+- [Pricing](https://solink.com/pricing-review/)
+- [Support](https://help.solink.com/)
+- [Changelog](https://help.solink.com/docs/release-notes/web)
+- [Security](https://solink.com/security/)
+- [Terms of service](https://solink.com/legal/terms-of-service/)
+- [Privacy policy](https://solink.com/legal/privacy-policy/)
+
+## API Evangelist rating
+
+**Kin Score 50.1** — developing · rubric 0.27.0 · scored 2026-12-22
+
+| Facet | Score |
+|---|---|
+| Discoverability | 58.9 |
+| Contract quality | 43.3 |
+| Contract governance | 65.5 |
+| Operational transparency | 54.7 |
+| Developer ergonomics | 54.8 |
+| Access clarity | 31.6 |
+
+**Agent readiness 50.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/solink/](https://apis.io/providers/solink/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Solink: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/solink/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
